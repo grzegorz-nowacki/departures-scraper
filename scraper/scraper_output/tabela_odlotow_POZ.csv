@@ -38049,3 +38049,6 @@ Data;Czas;Kierunek;Przewoznik;Rejs;Status;;Lotnisko wylotowe
                       Walencja (VLC);Ryanair;NrrejsuFR4741;0;;"POZ"
                       Amsterdam (AMS);KLM;NrrejsuKL1342;0;;"POZ"
                       Londyn - Stansted (STN);Ryanair;NrrejsuFR1751;0;;"POZ"
+2026-12-20;-;Kierunek                       
+                        Porto (OPO);Ryanair;NrrejsuFR3720;0;;"POZ"
+                        Phu Quoc (PQC);World2Fly;Nrrejsu2W7507;0;;"POZ"
